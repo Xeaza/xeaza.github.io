@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Double Latch Privacy Policy</title>
-  <meta name="description" content="How Double Latch handles local care records, optional analytics and crash diagnostics, retention, deletion, backups, and support messages.">
+  <meta name="description" content="Where Double Latch stores care records, what optional analytics and crash reports contain, and how to control sharing or request deletion.">
   <link rel="canonical" href="https://taylorwrightsanson.com/doublelatch/privacy_policy.html">
   <link rel="stylesheet" href="/doublelatch/styles.css">
 </head>
@@ -21,61 +21,60 @@
     <section class="hero" aria-labelledby="title">
       <p class="eyebrow">Double Latch</p>
       <h1 id="title">Privacy policy</h1>
-      <p class="updated">Last updated: November 12, 2026</p>
-      <p class="lead">Your feeding and diaper records are stored on your device. Double Latch has no account or advertising. Optional usage analytics and crash diagnostics are on by default when no preference has been saved. You can turn sharing off in Settings. Saved care records are not uploaded to a developer-operated backend.</p>
-      <p>This policy explains how we handle information in connection with Double Latch and its support website. Contact us using the email address below with privacy questions.</p>
+      <p class="updated">Last updated November 25, 2026</p>
+      <p class="lead">Double Latch keeps your baby's care history on your device. In versions 1.0.2 and 1.0.3, optional usage and diagnostic sharing starts on unless you have already turned it off. To change it, open the app's <strong>Settings</strong> and turn off <strong>Share usage &amp; diagnostics</strong>. You can keep using all the care features.</p>
+      <p>This policy covers Double Latch and its support website. The app works without an account. We do not sell your information, show ads, or track you across other companies' apps or websites.</p>
     </section>
     <div class="policy">
       <section aria-labelledby="records">
-        <h2 id="records">Information you enter</h2>
-        <p>The app stores the information you choose to add: baby names and profile colors, optional photos, nursing sides and times, bottle amounts and milk types, diaper changes and notes, and app preferences. It supports profiles for one, two, or more babies.</p>
-        <p>This information is kept in the app's local storage. We do not receive it automatically, use it to track you, sell it, or use it for advertising. There is no automatic caregiver sharing or device-to-device sync.</p>
-      </section>
-      <section aria-labelledby="photos">
-        <h2 id="photos">Optional photos and notifications</h2>
-        <p>If you add a profile photo, you choose it with Apple's system photo picker. The app stores a smaller copy locally and does not request access to your entire photo library or camera.</p>
-        <p>If enabled, local notifications and Live Activities show feeding information on your device, including the Lock Screen. You can control their visibility and permissions in your device settings. Double Latch does not use a developer-operated remote notification server.</p>
-      </section>
-      <section aria-labelledby="exports">
-        <h2 id="exports">Exports, backups, and Apple services</h2>
-        <p>You can choose to export CSV files or a full backup through the system sharing interface. Those files contain the records you export; full backups also include profiles, optional photos, and preferences. Where the file goes depends on the destination you select, such as Files, iCloud Drive, an email app, or another person.</p>
-        <p>Your device or iCloud backups may also include app data, depending on your Apple settings. Double Latch does not use CloudKit or its own server to sync your records.</p>
-        <p>Apple separately handles App Store or TestFlight distribution and may process usage or diagnostic information according to its own policies and your settings. Apple's services and any destination you choose for an exported file have their own privacy practices.</p>
+        <h2 id="records">Your family's records</h2>
+        <p id="families">Parents and caregivers enter information about babies in their care. The app does not ask children to provide information. You choose what to enter for each baby, including a name, profile color, photo, nursing sides and times, bottle amounts and milk types, diaper changes, and diaper notes. The app keeps these records and your care preferences in its local storage. It does not automatically send your care history to us, to another caregiver, or to another device.</p>
+        <p>If you add a photo, Apple's photo picker gives the app access to the image you select. The app saves a smaller copy in the baby's profile. Removing that copy leaves the original in your photo library.</p>
       </section>
       <section aria-labelledby="analytics">
-        <h2 id="analytics">Optional usage analytics and crash diagnostics</h2>
-        <p>Double Latch offers optional usage analytics and crash diagnostics through the Share usage &amp; diagnostics setting. Sharing is on by default when no preference has been saved. You can turn it off in Settings at any time, and an existing off preference is preserved. While sharing is enabled, PostHog processes feature-use events (such as starting a timer or saving an entry), event times, a randomly generated device identifier, app and operating-system versions, and crash stack addresses to help us improve reliability and understand feature use. Even without names, these device-associated events can indicate use of nursing, bottle, or diaper features.</p>
-        <p>We exclude baby names and care-record identifiers, photos, notes, nursing side, diaper contents, bottle amounts, saved care records, backup contents, exception messages, and screen recordings. Automatic screen and interaction capture, session replay, surveys, and location enrichment are disabled. We do not use this information for advertising, data brokerage, or tracking across other companies' apps or websites. PostHog processes this data in its US service; see <a href="https://posthog.com/privacy">PostHog's privacy policy</a>.</p>
-        <p>You can disable sharing in Settings at any time to stop new collection. This does not erase information already received. Contact us using the address below for questions about retention or deletion; without an account, we may not be able to associate a request with an anonymous device identifier. Restoring a care backup does not enable sharing. Support correspondence remains separate.</p>
+        <h2 id="analytics">What gets shared with PostHog</h2>
+        <p>When <strong>Share usage &amp; diagnostics</strong> is on, Double Latch sends the following information to PostHog's US service to help us understand feature use and investigate failures. Version 1.0.0 does not include PostHog.</p>
+        <ul>
+          <li><strong>Care actions.</strong> Events can show when you start or stop a timer, use a shortcut, or save, edit, delete, or undo deletion of an entry. A diaper event can say wet, poop, or both. Events can distinguish a quick log, an editor, or a shortcut. A nursing event can say whether you followed the suggested side, replaced another timer, or confirmed overlapping feeds. A shortcut event can report the outcome and a general reason for failure.</li>
+          <li><strong>Profiles and settings.</strong> Events can show profile creation, edits, archiving or reactivation, and the feeding mode. When you change a setting, the event can include the new feeding mode, bottle unit, time display, or automatic timer limit in minutes.</li>
+          <li><strong>Technical details.</strong> Events and logs can include timestamps, random installation and session identifiers, and app, operating-system, and analytics software versions. A diagnostic log can record startup, whether the app is in the foreground, or whether a backup opened from another app was restored successfully. Crash reports can include the type of error, technical error text, stack addresses, and identifiers for the software involved.</li>
+        </ul>
+        <p>The identifiers can link actions on the same device. Even without a name, event times and diaper or feeding categories can reveal a care routine. Usage events and startup or restore logs omit baby names, profile and record IDs, photos, notes, the actual nursing side, bottle amounts and milk types, and backup contents. The app does not record your screen or automatically capture taps or text you enter.</p>
+        <p>PostHog receives your IP address when the app connects. The app asks PostHog to skip using the address to estimate your location. <a href="https://posthog.com/docs/privacy/data-storage">How PostHog handles data</a> and <a href="https://posthog.com/privacy">PostHog’s privacy policy</a>.</p>
+        <p>Turning sharing off stops new usage events and diagnostic logs. Information already queued may still be delivered. If sharing was on during the current app session, a crash report can remain on the device and be sent if you turn sharing back on. When you open the app with sharing off, it does not start PostHog.</p>
       </section>
-      <section aria-labelledby="retention">
-        <h2 id="retention">Retention and deletion of optional diagnostics</h2>
-        <p>We use optional usage and diagnostic information to understand feature use and investigate reliability problems. Analytics and crash events follow the event-retention settings for our PostHog project; diagnostic logs follow separate log-retention settings. Retention depends on the service settings and plan. Expiration and permanent deletion are separate processes, so expired information may remain while deletion is processed. We do not promise that disabling sharing or deleting the app immediately erases information already received.</p>
-        <p>To ask about retention, access, or deletion, email <a href="mailto:doublelatch@gmail.com?subject=Double%20Latch%20privacy">doublelatch@gmail.com</a>. We will explain what we can locate and arrange deletion of associated information where we can identify it. Double Latch has no account and does not attach your name or email address to analytics, so an email address alone may not let us locate a device's diagnostic information. We may ask for limited technical information to identify the relevant data; please do not send baby names, photos, feeding history, or backup files.</p>
-        <p>Turning sharing off stops new collection. A deletion request is a separate step. Deletion can take time to complete in the service, and we will distinguish a submitted request from confirmed completion. Support emails are handled separately as described below.</p>
+      <section aria-labelledby="photos">
+        <h2 id="photos">Notifications, Live Activities, and Siri</h2>
+        <p>If you allow notifications, a timer-limit alert can show the baby's name and how long the feed lasted. A Live Activity can show the name or initial, nursing side, and timer on the Lock Screen or Dynamic Island. You can change Lock Screen visibility in your device settings.</p>
+        <p>In versions with nursing shortcuts, the app makes eligible babies' names and profile identifiers available to Apple's Shortcuts system so you can choose a timer. Siri or Shortcuts can display or speak a baby's name, the nursing side, and whether a timer is running. Apple handles Siri requests according to your device and settings. <a href="https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/">Siri, Dictation &amp; Privacy</a>.</p>
+      </section>
+      <section aria-labelledby="exports">
+        <h2 id="exports">Exports, backups, and restore</h2>
+        <p>You can share separate nursing, bottle, and diaper CSV files using the system share sheet. Each file includes the entries of that type, including entries for archived profiles. It contains baby names, identifiers, times, and details such as nursing side, bottle amount and milk type, or diaper notes. The recipient or service you choose receives the file.</p>
+        <p><strong>Save full backup</strong> lets you choose a file location, such as Files or iCloud Drive. The backup includes all profiles, optional photos, records, and care preferences. Double Latch does not put a password on the file. Anyone who can read it can read its contents. Confirming <strong>Restore full backup</strong> replaces the profiles, records, and care preferences on that device. Your analytics sharing choice is stored separately.</p>
+        <p>Apple device backups may also include Double Latch data, depending on your backup settings. Apple handles App Store and TestFlight distribution and may receive usage or diagnostic information under its own policies and your Apple settings. <a href="https://support.apple.com/en-us/108770">What iCloud backs up</a>.</p>
       </section>
       <section aria-labelledby="control">
-        <h2 id="control">Your choices and deleting information</h2>
-        <p>You can edit profiles and photos, correct or delete individual feeding and diaper records, and change app preferences. Archiving a profile keeps its history; it does not erase the records.</p>
-        <p>Deleting the app using your device's Delete App control removes its local app data. Offloading an app can retain its data. Exported files, copies shared with others, and device or iCloud backups are managed separately through their respective services and settings.</p>
-        <p>We cannot access, restore, or remotely delete information stored only on your device. Keep a full backup outside the app if you want to preserve your records before deleting the app or replacing a device.</p>
+        <h2 id="control">Editing and deleting local records</h2>
+        <p>You can edit profiles, remove a profile photo, and correct or delete individual care entries. Archiving a baby hides the profile from tracking and preserves its history. After you delete a bottle entry, the profile can still remember the most recently saved amount, unit, and milk type to prefill the next bottle.</p>
+        <p>Using <strong>Delete App</strong> removes the app and its local data. Offloading the app keeps its data. You manage exported files and device backups separately, and recipients control any copies you shared. We cannot access, recover, or erase the care records on your device.</p>
+      </section>
+      <section aria-labelledby="retention">
+        <h2 id="retention">Retention and deletion of analytics and diagnostics</h2>
+        <p>Usage events and crash reports follow the event-retention settings for our PostHog project. Diagnostic logs follow separate log-retention settings. Deletion takes time after data expires. Turning sharing off or deleting the app does not erase information PostHog has already received.</p>
+        <p>For questions about retention, access, or deletion, email <a href="mailto:doublelatch@gmail.com?subject=Double%20Latch%20privacy">doublelatch@gmail.com</a>. The app does not attach your name or email address to these events. We may need limited technical information to locate data associated with your installation. We will explain what we can identify, arrange deletion where we can identify your data, and let you know whether deletion is pending or complete. Please leave baby names, photos, care history, and backups out of your request.</p>
       </section>
       <section aria-labelledby="support">
-        <h2 id="support">Contact us</h2>
-        <p>If you email us, we receive your email address and the message or attachments you choose to send. We use that information to respond, troubleshoot, and maintain support records for as long as reasonably needed. Our email provider processes those communications as part of delivering email.</p>
-        <p>You do not need to send baby photos, identifiable feeding records, or backup files to ask for help. Contact <a href="mailto:doublelatch@gmail.com?subject=Double%20Latch%20privacy">doublelatch@gmail.com</a> with privacy questions or requests about support correspondence.</p>
+        <h2 id="support">Contacting support</h2>
+        <p>If you email us, we and our email provider receive your email address, message, and any attachments you choose to send. We use them to answer your question and troubleshoot, and keep support correspondence for as long as reasonably needed for those purposes. You can use the privacy email above to ask about or request deletion of correspondence.</p>
       </section>
       <section aria-labelledby="website">
         <h2 id="website">This website</h2>
-        <p>These support pages use no advertising, analytics scripts, tracking pixels, embedded third-party content, or contact forms. They are hosted on GitHub Pages. GitHub may process ordinary request information needed to serve and protect the website under its own privacy practices.</p>
-      </section>
-      <section aria-labelledby="families">
-        <h2 id="families">Parents and caregivers</h2>
-        <p>Double Latch is designed for parents and caregivers to record information about babies in their care. It does not directly solicit information from children. Information an adult chooses to enter about a baby follows the local-storage practices described above.</p>
+        <p>The support and privacy pages use no ads, analytics scripts, tracking pixels, third-party embeds, or contact forms. GitHub Pages hosts these pages and logs visitors' IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a>.</p>
       </section>
       <section aria-labelledby="changes">
         <h2 id="changes">Changes to this policy</h2>
-        <p>If the app's data practices change, we will update this policy and the date above, along with any required App Store privacy disclosures. The current version will be available on this page.</p>
+        <p>If the app's data practices change, we will update this page, its date, and any affected App Store privacy disclosures.</p>
       </section>
     </div>
   </main>
