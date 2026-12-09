@@ -883,6 +883,14 @@ iframe {
   .apps-col__rowText {
     width: 100%;
   }
+  .apps-col__phone--wide {
+    width: 100%;
+    max-width: 26rem;
+  }
+  .apps-col__phone--wide img {
+    width: 100%;
+    max-height: none;
+  }
 }
 
 .phone-img {
