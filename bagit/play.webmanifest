@@ -1,0 +1,22 @@
+{
+  "id": "/bagit/",
+  "name": "Bag-it",
+  "short_name": "Bag-it",
+  "start_url": "/bagit/?online=1",
+  "scope": "/bagit/",
+  "display": "standalone",
+  "background_color": "#091321",
+  "theme_color": "#091321",
+  "icons": [
+    {
+      "src": "./bagit-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./bagit-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
